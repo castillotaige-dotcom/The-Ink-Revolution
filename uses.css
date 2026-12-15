@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #faf7f2ff;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    width: 100%;
+    height: fit-content; /*guess*/
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1918ff;
+}
+
+#header {
+    width: fit-content;
+    margin: clamp(2rem, 7vw, 3rem) clamp(3rem, 7vw, 6rem); /*guess*/
+}
+
+#title {
+    font-size: clamp(3rem, 7vw, 5rem); /*guess*/
+    margin: 0;
+    padding-left: clamp(1.5rem, 9vw, 3rem);
+    color: white;
+}
+
+#subtitle {
+    font-size: clamp(1.5rem, 7vw, 2.5rem); /*guess*/
+    margin: 0;
+    padding-left: clamp(1.5rem, 9vw, 3rem);
+    color: #b58938ff;
+}
+
+main {
+    width: auto; /*did I do this right?*/
+    margin: clamp(2rem, 7vw, 3rem) clamp(3rem, 7vw, 6rem); /*guess*/
+    display: flex;
+    flex-direction: column;
+}
+
+article {
+    margin: clamp(0.5rem, 3vw, 1rem);
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 5px solid #9e2a2bff;
+    border-bottom: 5px solid #9e2a2bff;
+    border-radius: 15px;
+    background-color: white;
+}
+
+article p {
+    font-size: clamp(1rem, 5vw, 2rem);
+    padding: clamp(0.5rem, 3vw, 1rem);
+    margin: clamp(0.5rem, 3vw, 1rem);
+    text-align: center;
+    color: #1a1918ff;
+}
+
+section {
+    margin-top: clamp(2rem, 3vw, 4rem);
+    background-color: #9e2a2bff;
+    border-radius: 15px;
+}
+
+.infosection {
+    margin: clamp(0.5rem, 3vw, 1rem);
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+h3, .infosection p {
+    padding: clamp(0.5rem, 3vw, 1rem);
+    margin: clamp(0.5rem, 3vw, 1rem);
+    width: clamp(4rem, 75vw, 65rem);
+    text-align: center;
+}
+
+h3 {
+    font-size: clamp(1rem, 7vw, 1.8rem);
+    margin-bottom: 0;
+    color: #d6951eff;
+}
+
+.infosection p {
+    font-size: clamp(0.5rem, 5vw, 1.4rem);
+    margin-top: 0;
+    color: #faf7f2ff;
+}
+
+#sectone {
+    margin-bottom: 0;
+}
+
+#secttwo, #sectthree {
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+#sectfour {
+    margin-top: 0;
+}
+
+#infoone, #infotwo, #infothree {
+    margin-bottom: 0;
+    padding-bottom: clamp(1rem, 6vw, 2rem);
+    border-bottom: 5px solid #640c0cff;
+}
+
+.btns {
+    width: auto;
+    margin: clamp(2rem, 7vw, 3rem) clamp(3rem, 7vw, 6rem);
+    display: flex;
+    justify-content: center;
+    gap: clamp(2rem, 1vw + 1rem, 5rem);
+}
+
+#navbtn {
+    margin-bottom: 0;
+}
+
+#navbtn a {
+    font-size: clamp(1.375rem, 1vw + 1rem, 1.75rem);
+}
+
+#homebtn {
+    margin-top: 1rem;
+}
+
+#homebtn a {
+    font-size: clamp(1.1rem, 1vw + 1rem, 1.5rem);
+}
+
+a {
+    padding: 0.4em;
+    border-radius: 6px;
+    width: 4.5em;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.5s ease;
+    background-color: #8b2626ff;
+    color: #faf7f2ff;
+}
+
+a:visited {
+    text-decoration: none;
+}
+
+a:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 10px #ccccccff;
+}
+
+footer {
+    background-color: #1a1918ff;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+footer p {
+    margin-left: clamp(0.5rem, 3vw, 1rem);
+    margin-right: clamp(0.5rem, 3vw, 1rem);
+    font-size: clamp(0.5rem, 5vw, 1rem);
+    color: #faf7f2ff;
+}

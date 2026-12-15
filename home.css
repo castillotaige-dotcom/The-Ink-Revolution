@@ -1,34 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     width: 100%;
     min-height: 100vh;
+    background-color: #faf7f2ff;
+    margin: 0;
+    padding: 0;
 }
 
 header {
     width: 100%;
-    height: 20vh; /*guess*/
+    height: fit-content; /*guess*/
     margin: 0;
+    padding: 0;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    border: 0.5px solid red;
+    background-image: 
+       linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 1)), 
+       url("https://codehs.com/uploads/904626afeedbfd83e8edcd7d37438c58");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    
 }
 
 #header {
     width: fit-content;
-    margin: 10%; /*guess*/
+    margin: clamp(2rem, 7vw, 3rem) clamp(3rem, 7vw, 6rem); /*guess*/
 }
 
 #title {
-    font-size: 3rem; /*guess*/
+    font-size: clamp(3rem, 7vw, 5rem); /*guess*/
+    margin: 0;
+    padding-left: clamp(1.5rem, 9vw, 3rem);
 }
 
 #subtitle {
-    font-size: 2.5rem; /*guess*/
+    font-size: clamp(1.5rem, 7vw, 2.5rem); /*guess*/
+    margin: 0;
+    padding-left: clamp(1.5rem, 9vw, 3rem);
 }
 
 main {
-    width: fit-content; /*did I do this right?*/
-    margin: 10%; /*guess*/
-    
-
+    width: auto; /*did I do this right?*/
+    margin: clamp(2rem, 7vw, 3rem) clamp(3rem, 7vw, 6rem); /*guess*/
+    display: flex;
+    flex-direction: column;
 }
 
+article {
+    margin: clamp(0.5rem, 3vw, 1rem);
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 5px solid #9e2a2bff;
+    border-bottom: 5px solid #9e2a2bff;
+    border-radius: 15px;
+    background-color: white;
+}
+
+article p {
+    font-size: clamp(1rem, 5vw, 2rem);
+    padding: clamp(0.5rem, 3vw, 1rem);
+    margin: clamp(0.5rem, 3vw, 1rem);
+    text-align: center;
+    border-radius: 15px;
+    color: #1a1918ff;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    margin: clamp(0.5rem, 3vw, 1rem);
+    margin-top: clamp(2rem, 3vw, 4rem);
+    justify-content: space-around;
+    align-items: space-around;
+    
+}
+
+.navbox {
+    width: clamp(10rem, 30vw, 19rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    margin: clamp(0.5rem, 3vw, 1rem);
+    border-radius: 15px;
+    background-color: #9e2a2bff;
+    transition: transform 0.5s ease;
+    text-decoration: none;
+}
+
+.navbox h3 {
+    font-size: clamp(1rem, 5vw, 2.5rem);
+    text-align: center;
+    margin-left: clamp(0.5rem, 3vw, 1rem);
+    margin-right: clamp(0.5rem, 3vw, 1rem);
+    color: #faf7f2ff;
+    text-decoration: none;
+}
+
+.navbox:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 10px #ccccccff;
+}
+
+.navbox:visited {
+    color: #faf7f2ff;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #1a1918ff;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+footer p {
+    margin-left: clamp(0.5rem, 3vw, 1rem);
+    margin-right: clamp(0.5rem, 3vw, 1rem);
+    color: #faf7f2ff;
+}
