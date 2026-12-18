@@ -109,6 +109,10 @@ article p {
     opacity: 0;
 }
 
+.hover-text p {
+    font-size: 1.1rem;
+}
+
 .card:hover .default-text {
     opacity: 0;
 }
